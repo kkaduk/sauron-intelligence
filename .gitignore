@@ -1,0 +1,28 @@
+# Scala / sbt build output
+target/
+project/target/
+project/project/
+.scala-build/
+.bsp/
+.metals/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Local operating-system and runtime files
+.DS_Store
+*.class
+*.log
+
+# Local secrets and deployment overrides
+.env
+.env.*
+!.env.example
+application.local.conf
+.bloop/
+.vscode/
+project/.bloop/
+project/metals.sbt
+snapshots
